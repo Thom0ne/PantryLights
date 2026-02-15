@@ -1,0 +1,6 @@
+.pio
+.vscode
+.clangd
+cmake-build-*
+*.pyc
+.DS_Store
